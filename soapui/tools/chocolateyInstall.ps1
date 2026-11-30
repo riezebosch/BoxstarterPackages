@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$Version = "5.10.0"
+$Version = "5.10.1"
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 $url64      = "https://dl.eviware.com/soapuios/$Version/SoapUI-x64-$Version.exe"
 
@@ -11,7 +11,7 @@ $packageArgs = @{
   fileType      = 'EXE'
   url64bit      = $url64
   softwareName  = 'soapui*'
-  checksum64    = '0d82adbe48268a7c3851337e379c486ffb3827c09f26f112078524e056d08c8f'
+  checksum64    = '103d0bbb7bd05168d63266fb34ebea6d63a29d54370fb2d9b1abfa828911be1c'
   checksumType64= 'sha256'
   silentArgs    = "-q"
   validExitCodes= @(0, 3010, 1641)
