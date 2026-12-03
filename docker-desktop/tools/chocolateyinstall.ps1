@@ -2,8 +2,8 @@
 
 $packageName = 'docker-desktop'
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url64 = 'https://desktop.docker.com/win/main/amd64/247138/DockerDesktop.msi'
-$checksum64 = 'c47eba6ce2ff9c5652a49ab97b33bc089d71a06f16b45ad9091724963fe04f82'
+$url64 = 'https://desktop.docker.com/win/main/amd64/247714/DockerDesktop.msi'
+$checksum64 = '1b6c5a95139fc43b548588aff53976d6b39b46cd50b38b9109f8a9835ae8d99f'
 
 $packageArgs = @{
   packageName    = $packageName
